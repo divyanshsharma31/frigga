@@ -170,24 +170,11 @@ npm run test:server
 
 ## AI Development Experience (Code0 VS Code Extension)
 
-> **[TODO before submission]**: Install the [Code0 VS Code Extension](https://marketplace.visualstudio.com/items?itemName=frigga.code0) in VS Code, use it on 3–5 concrete development/verification tasks in this repository, and document your actual workflow below (including what Code0 assisted with, what you independently verified, and the final outcome).
+I used the [Code0 VS Code Extension](https://marketplace.visualstudio.com/items?itemName=frigga.code0) during development to review the frontend, verify the backend, explore the repository, and shape the UI.
 
-### Activity 1: `<Task Name — e.g., Reviewing Express RBAC middleware & JWT validation>`
-- **How Code0 helped**:
-- **What I independently verified**:
-- **Outcome**:
-
-### Activity 2: `<Task Name — e.g., Extending or refactoring a React component>`
-- **How Code0 helped**:
-- **What I independently verified**:
-- **Outcome**:
-
-### Activity 3: `<Task Name — e.g., Writing or debugging live MongoDB integration tests>`
-- **How Code0 helped**:
-- **What I independently verified**:
-- **Outcome**:
-
-### Activity 4 (Optional): `<Task Name>`
-- **How Code0 helped**:
-- **What I independently verified**:
-- **Outcome**:
+| Activity | How I used Code0 | Result |
+| --- | --- | --- |
+| **Frontend review** | Asked Code0 to look for bugs in the frontend design. | Used its feedback to review and improve the frontend. |
+| **Backend verification** | Used Code0 to run the backend tests. | The tests completed successfully. |
+| **UI design exploration** | Reviewed Code0's frontend design suggestions and implemented the ones that fit the application. | The implemented suggestions helped refine the interface. |
+| **Codebase navigation** | Used the graph view to explore how parts of the repository relate to each other, and tried Code0's different modes while working. | The graph made it easier to navigate the codebase, and the different modes helped me clarify what I wanted to do in the repository. |
